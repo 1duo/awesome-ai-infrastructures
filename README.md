@@ -262,7 +262,7 @@ allows them to upload and browse the code assets, submit distributed jobs, and q
 
 - **Configuration**: A configuration is an instance from the search space, that is, each hyperparameter has a specific value.
 
-- **Trial**: Trial is an individual attempt at applying a new configuration (e.g., a set of hyperparameter values, a specific nerual architecture). Trial code should be able to run with the provided configuration.
+- **Trial**: Trial is an individual attempt at applying a new configuration (e.g., a set of hyperparameter values, a specific neural architecture). Trial code should be able to run with the provided configuration.
 
 - **Tuner**: Tuner is an AutoML algorithm, which generates a new configuration for the next try. A new trial will run with this configuration.
 
@@ -376,7 +376,7 @@ allows them to upload and browse the code assets, submit distributed jobs, and q
 
 - **TensorFlow Lite Model File**: A model file format based on FlatBuffers, that has been optimized for maximum speed and minimum size.
 
-### [TensorRT](https://developer.nvidia.com/tensorrt) ([NVIDIA]())
+### [TensorRT](https://developer.nvidia.com/tensorrt) ([NVIDIA](https://www.nvidia.com/))
 
 > NVIDIA TensorRT™ is a platform for high-performance deep learning inference. It includes a deep learning inference optimizer and runtime that delivers low latency and high-throughput for deep learning inference applications.
 
@@ -557,7 +557,7 @@ to any order.
 
 #### Components:
 
-- **Fusion**: Fuse multiple ops to to decrease memory usage.
+- **Fusion**: Fuse multiple ops to decrease memory usage.
 
 - **Data layout abstraction**: Make abstraction easier and faster with nGraph translating element order to work best for a given or available device.
 
@@ -589,7 +589,7 @@ to any order.
 
 > The MLIR project aims to define a common intermediate representation (IR) that will unify the infrastructure required to execute high performance machine learning models in TensorFlow and similar ML frameworks. This project will include the application of HPC techniques, along with integration of search algorithms like reinforcement learning. This project aims to reduce the cost to bring up new hardware, and improve usability for existing TensorFlow users.
 
-| [__homepage__]() | [__github__](https://github.com/tensorflow/mlir) | [__talk__](https://www.youtube.com/watch?v=qzljG6DKgic) | [__slices__](https://llvm.org/devmtg/2019-04/slides/Keynote-ShpeismanLattner-MLIR.pdf) |
+| [__homepage__](https://mlir.llvm.org/) | [__github__](https://github.com/tensorflow/mlir) | [__talk__](https://www.youtube.com/watch?v=qzljG6DKgic) | [__slices__](https://llvm.org/devmtg/2019-04/slides/Keynote-ShpeismanLattner-MLIR.pdf) |
 
 #### Architecture:
 
