@@ -683,6 +683,14 @@ Network compression can reduce the footprint of a neural network, increase its i
 - **Search Protocols**: resource-constrained compression,
 accuracy-guaranteed compression.
 
+# Debugging and Reliability
+
+### WFGY 16 Problem Map, RAG failure mode taxonomy
+
+> Open source map of 16 real world failure modes (No.1 to No.16) for LLM plus RAG systems, with debugging checklists and mitigation ideas.
+
+| [__Problem Map README__](https://github.com/onestardao/WFGY/tree/main/ProblemMap#readme) |
+
 # Courses
 
 #### CSE 599W Systems for ML (University of Washington)
