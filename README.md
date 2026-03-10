@@ -346,6 +346,13 @@ allows them to upload and browse the code assets, submit distributed jobs, and q
 
 - **Model Layer**: provide necessary functions of PS and support targeted optimization for performance. It hosts functionalities such as model pull/push operations, multiple sync protocols, model partitioner, etc. This layer bridges between the worker layer and the PS layer.
 
+
+### [Ingero](https://github.com/ingero-io/ingero) - eBPF-based GPU Causal Observability
+
+> Ingero is an eBPF-based GPU causal observability agent for AI infrastructure. It traces CUDA Runtime/Driver APIs via uprobes and host kernel events (CPU scheduling, memory, process lifecycle) via tracepoints to build causal chains explaining GPU latency. Designed for zero-config, <2% overhead, always-on production use. Includes an MCP server for AI-assisted investigation.
+
+| [__github__](https://github.com/ingero-io/ingero) |
+
 # Deployment and Optimizations
 
 ### CoreML ([Apple](https://www.apple.com/))
