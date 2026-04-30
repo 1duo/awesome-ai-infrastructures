@@ -799,3 +799,4 @@ batch size during training
 #### [Federated Learning for Mobile Keyboard Prediction](https://arxiv.org/abs/1811.03604)
 
 #### [A Generic Framework for Privacy Preserving Deep Learning](https://arxiv.org/abs/1811.04017)
+- [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor-frontend) - AI monitoring dashboard for AI agents and LLMs. [Demo](https://flik2002.github.io/openclaw-monitor-frontend)
