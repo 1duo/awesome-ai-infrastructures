@@ -346,6 +346,12 @@ allows them to upload and browse the code assets, submit distributed jobs, and q
 
 - **Model Layer**: provide necessary functions of PS and support targeted optimization for performance. It hosts functionalities such as model pull/push operations, multiple sync protocols, model partitioner, etc. This layer bridges between the worker layer and the PS layer.
 
+### [KV Cache Store](https://kvcachestore.com/) - Reusable KV Cache Artifacts for LLM Inference
+
+> KV Cache Store is a platform for verifying, quantizing, uploading, and sharing key/value (KV) cache artifacts between large-language-model inference runs. The open-source `kvcdn` Rust CLI generates artifacts offline, validates them bit-exact, and uploads them to a hosted registry via presigned URLs. Teams can reuse precomputed attention states across RAG and long-context prompts to cut prefill latency and cost.
+
+| [__homepage__](https://kvcachestore.com/) | [__github__](https://github.com/kvcachestore/kvcdn) | [__docs__](https://docs.kvcachestore.com/quickstart) |
+
 # Deployment and Optimizations
 
 ### CoreML ([Apple](https://www.apple.com/))
