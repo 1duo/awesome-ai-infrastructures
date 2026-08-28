@@ -799,3 +799,4 @@ batch size during training
 #### [Federated Learning for Mobile Keyboard Prediction](https://arxiv.org/abs/1811.03604)
 
 #### [A Generic Framework for Privacy Preserving Deep Learning](https://arxiv.org/abs/1811.04017)
+| [GPUVista](https://gpuvista.com) | Live cloud-GPU price board, 16+ providers, India + Global, 11 GPU models, weekly refresh |
