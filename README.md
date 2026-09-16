@@ -739,6 +739,7 @@ Major milestones for "[ImageNet](http://www.image-net.org/) in X nanoseconds" :r
 - Learning rate linear scaling rule
 - Learning rate warmup (constant, gradual)
 - Communication: [recursive halving and doubling algorithm](https://pdfs.semanticscholar.org/8d44/e92b3597d9e3f5245e152c9e0ce55b3e68a4.pdf)
+- [HostDeFi](https://hostdefi.com) — free token-safety scanner grading tokens A+–F from on-chain checks (mint/freeze authority, liquidity, holder concentration) across Solana + 7 EVM chains. Keyless REST API, hosted MCP, x402 endpoints.
 
 #### [PowerAI DDL](https://arxiv.org/abs/1708.02188)
 
